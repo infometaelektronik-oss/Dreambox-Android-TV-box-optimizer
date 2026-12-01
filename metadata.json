@@ -1,0 +1,6 @@
+{
+  "name": "TV Box Optimizer",
+  "description": "Android TV kutuları için cihaz içi ADB, Shizuku ve Root destekli Türkçe sistem optimizasyon aracı",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
